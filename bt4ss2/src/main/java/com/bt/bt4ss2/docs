@@ -1,0 +1,27 @@
+1. Phân tích SOAP
+
+SOAP, viết tắt của Simple Object Access Protocol, là một giao thức Web Service có cấu trúc chặt chẽ, thường sử dụng XML để trao đổi dữ liệu. SOAP có thể hoạt động trên nhiều giao thức truyền tải khác nhau như HTTP, SMTP, TCP hoặc FTP.
+
+Ưu điểm của SOAP
+
+SOAP phù hợp với các hệ thống doanh nghiệp lớn, đặc biệt là tài chính, ngân hàng, bảo hiểm, nơi yêu cầu tính ổn định, bảo mật và toàn vẹn dữ liệu cao. SOAP hỗ trợ các chuẩn mở rộng như WS-Security, WS-ReliableMessaging và WS-AtomicTransaction. Đây là những chuẩn quan trọng trong các giao dịch tài chính vì chúng giúp bảo vệ dữ liệu, đảm bảo thông điệp được truyền đáng tin cậy và hỗ trợ giao dịch phân tán.
+
+SOAP cũng có hợp đồng dịch vụ rõ ràng thông qua WSDL. Nhờ WSDL, client và server có thể hiểu chính xác cấu trúc request, response, kiểu dữ liệu và các operation được hỗ trợ. Điều này rất phù hợp với hệ thống legacy core banking, nơi thay đổi API cần được kiểm soát nghiêm ngặt.
+
+Nhược điểm của SOAP
+
+SOAP có độ phức tạp cao hơn REST. Dữ liệu XML thường dài và nặng hơn JSON, làm tăng kích thước request/response. Điều này có thể khiến hiệu suất thấp hơn trong các hệ thống cần phản hồi nhanh hoặc có lượng truy cập lớn.
+
+Việc phát triển SOAP cũng mất nhiều thời gian hơn do cần định nghĩa WSDL, schema XML, xử lý envelope, header và các chuẩn WS-* phức tạp. Vì vậy, SOAP không phải lựa chọn tối ưu cho các ứng dụng web/mobile hiện đại cần phát triển nhanh.
+
+2. Phân tích REST
+
+REST, viết tắt của Representational State Transfer, là phong cách kiến trúc phổ biến cho các API hiện đại. REST thường sử dụng HTTP làm giao thức truyền tải và hỗ trợ nhiều định dạng dữ liệu như JSON, XML, text.
+
+Ưu điểm của REST
+
+REST nhẹ, đơn giản và dễ triển khai. REST tận dụng trực tiếp các phương thức HTTP như GET, POST, PUT, DELETE để thao tác với tài nguyên. JSON là định dạng phổ biến trong REST vì nhỏ gọn, dễ đọc và dễ xử lý trên web/mobile.
+
+REST thường stateless, nghĩa là mỗi request chứa đủ thông tin để server xử lý mà không cần lưu trạng thái phiên làm việc. Điều này giúp hệ thống dễ scale ngang bằng cách thêm nhiều instance service phía sau load balancer.
+
+REST rất phù hợp với microservices vì mỗi service có thể phát triển, triển khai và mở rộng độc lập. Các team có thể phát triển tính năng nhanh hơn, dễ tích hợp với frontend, mobile app, gateway và hệ thống bên thứ ba.
